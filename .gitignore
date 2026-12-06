@@ -1,0 +1,11 @@
+# Compiled files
+*.exe
+*.out
+*.o
+
+# Output folder
+output/
+
+# Debug files
+*.pdb
+*.ilk
