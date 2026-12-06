@@ -1,0 +1,11 @@
+# Compiled executable files
+*.exe
+*.out
+*.o
+
+# Ignore compiled output folder
+output/
+
+# Debug files
+*.pdb
+*.ilk
