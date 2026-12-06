@@ -26,15 +26,15 @@ It contains source code, practical examples, experiments, and problem-solving ex
 
 | No. | Topic | Status |
 |---|---|---|
-| 01 | Variables and Data Types | 🟡 In Progress |
-| 02 | Strings | 🟡 In Progress |
-| 03 | Conditional Statements | ⬜ Upcoming |
-| 04 | Loops | ⬜ Upcoming |
-| 05 | Functions | ⬜ Upcoming |
-| 06 | Arrays and Vectors | ⬜ Upcoming |
-| 07 | Pointers and References | ⬜ Upcoming |
-| 08 | Object-Oriented Programming | ⬜ Upcoming |
-| 09 | STL and Data Structures | ⬜ Upcoming |
+| 01 | Variables and Data Types | 🟡 Covered |
+| 02 | Strings | 🟡 Covered |
+| 03 | Conditional Statements | ⬜ Covered |
+| 04 | Loops | 🟡 Covered |
+| 05 | Functions | 🟡 Covered |
+| 06 | Arrays and Vectors | 🟡 Covered |
+| 07 | Pointers and References | 🟡 Covered |
+| 08 | Object-Oriented Programming | 🟡 Covered |
+| 09 | STL and Data Structures | 🟡 Covered |
 
 ## 📁 Repository Structure
 
