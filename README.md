@@ -28,7 +28,7 @@ It contains source code, practical examples, experiments, and problem-solving ex
 |---|---|---|
 | 01 | Variables and Data Types | 🟡 Covered |
 | 02 | Strings | 🟡 Covered |
-| 03 | Conditional Statements | ⬜ Covered |
+| 03 | Conditional Statements | 🟡 Covered |
 | 04 | Loops | 🟡 Covered |
 | 05 | Functions | 🟡 Covered |
 | 06 | Arrays and Vectors | 🟡 Covered |
