@@ -1,78 +1,102 @@
-
 # 💻 C++ Learning Journey
 
 <p align="center">
-  <b>Learning C++ one concept at a time.</b>
-  <br>
-  Exploring programming fundamentals, problem-solving, and the foundations of software development.
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=C%2B%2B%20Learning%20Journey&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Learning-success?style=for-the-badge" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Learning+C%2B%2B+from+the+ground+up.;Understanding+concepts+through+implementation.;Building+logic+one+program+at+a+time." />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Compiler-GCC-525252?style=for-the-badge&logo=gnu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Editor-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Learning-2ea44f?style=for-the-badge" />
 </p>
 
 ---
 
-## 🚀 About This Repository
+## 01. About This Repository
 
 Welcome to my C++ learning journey!
 
-This repository documents my progress as I learn C++ from the fundamentals to more advanced programming concepts.
+This repository documents my progress in learning **C++ programming**, starting with fundamental concepts and gradually exploring more advanced topics.
 
-It contains source code, practical examples, experiments, and problem-solving exercises developed along the way.
+The focus is not just on writing code, but on understanding programming concepts, developing logical thinking, solving problems, and writing clean and readable programs.
 
-## 📚 Topics Covered
+Every program here represents a concept learned, an experiment conducted, or a problem solved.
+
+## 02. Topics & Concepts
 
 | No. | Topic | Status |
-|---|---|---|
-| 01 | Variables and Data Types | 🟡 Covered |
-| 02 | Strings | 🟡 Covered |
-| 03 | Conditional Statements | 🟡 Covered |
-| 04 | Loops | 🟡 Covered |
-| 05 | Functions | 🟡 Covered |
-| 06 | Arrays and Vectors | 🟡 Covered |
-| 07 | Pointers and References | 🟡 Covered |
-| 08 | Object-Oriented Programming | 🟡 Covered |
-| 09 | STL and Data Structures | 🟡 Covered |
+|:---:|---|:---:|
+| 01 | Variables and Data Types | ✅ Covered |
+| 02 | Strings | ✅ Covered |
+| 03 | Conditional Statements | 🔹 To Explore |
+| 04 | Loops | 🔹 To Explore |
+| 05 | Functions | 🔹 To Explore |
+| 06 | Arrays and Vectors | 🔹 To Explore |
+| 07 | Pointers and References | 🔹 To Explore |
+| 08 | Object-Oriented Programming | 🔹 To Explore |
+| 09 | STL and Data Structures | 🔹 To Explore |
 
-## 📁 Repository Structure
+*The roadmap will be updated as new concepts are explored.*
+
+## 03. Repository Structure
 
 ```text
 cpp-learning-journey/
 │
-├── source/       # C++ source files
-├── output/       # Local compiled programs (not tracked)
-├── README.md
-└── .gitignore
+├── source/
+│   ├── basics/
+│   ├── control-flow/
+│   ├── loops/
+│   ├── functions/
+│   ├── arrays/
+│   ├── pointers/
+│   └── OOP/
+│
+├── output/          # Local compiled executables
+│
+├── .gitignore
+└── README.md
 ```
 
-## ⚙️ Tools & Technologies
+## 04. Development Environment
 
-- **Language:** C++
-- **IDE:** Visual Studio Code
-- **Compiler:** GCC (g++)
-- **Environment:** MSYS2 UCRT64
-- **Version Control:** Git and GitHub
+| Tool | Technology |
+|---|---|
+| Language | C++ |
+| Code Editor | Visual Studio Code |
+| Compiler | GCC (g++) |
+| Environment | MSYS2 UCRT64 |
+| Version Control | Git & GitHub |
+| OS | Windows |
 
-## 🎯 Goals
+## 05. Learning Objectives
 
-- Build a strong foundation in C++.
-- Understand programming concepts through implementation.
-- Improve logical thinking and problem-solving.
-- Practice writing clean and readable code.
-- Gradually explore advanced C++ concepts.
+- Develop a strong foundation in C++ programming.
+- Understand programming concepts through practical implementation.
+- Improve logical thinking and problem-solving skills.
+- Learn to write structured, readable, and maintainable code.
+- Explore object-oriented programming and data structures.
+- Build consistency through regular coding practice.
 
----
+## 06. Progress & Philosophy
 
-## 🌱 Progress
+Learning programming is a continuous process of understanding, experimenting, debugging, and improving.
 
-This repository is a work in progress. Every program represents a small step towards becoming a better programmer.
+This repository is an evolving collection of that process. It will grow as I explore new concepts and challenge myself with more complex problems.
 
-**Learn. Code. Debug. Repeat.**
-
----
+<p align="center">
+  <b>Understand the logic. Write the code. Learn from the errors.</b>
+</p>
 
 <p align="center">
   <i>Consistency over perfection.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
 </p>
